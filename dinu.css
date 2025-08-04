@@ -1,0 +1,129 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+.header{
+    height: 500px;
+    width: 1200px;
+    background-image: url("png1.png");
+    background-position: center;
+    background-size: cover;
+    position: relative;
+}
+nav{
+    display: flex;
+    padding: 2% 6%;
+    justify-content: space-between;
+    align-items: center;
+}
+nav img{
+    width: 100px ;
+}
+.nav-links{
+    flex: 1;
+    text-align:left;
+}
+.nav-links ul li{
+    list-style: none;
+    display:inline-block;
+    padding:  8px  12px;
+    position: relative;
+
+}
+.nav-links ul li a{
+    color: rgb(227, 13, 27);
+    text-decoration: none;
+    font-size: 13px;
+}
+.nav-links ul li::after{
+    content: '';
+    width: 0;
+    height: 2px;
+    background-color: rgb(36, 225, 93);
+    display: block;
+    margin: auto;
+    transition: 0.5s;
+}
+.nav-links :hover::after{
+    width: 100%;
+}
+.text-box{
+    width: 90%;
+    color: rgb(14, 225, 14);
+    text-align: center;
+    top: 35%;
+    right: 10%;
+    position: absolute;
+    transform: translate(-50% -50%);
+}
+.text-box h1{
+    font-size: 43px;
+    text-align: center;
+    color: crimson;
+}
+.text-box p{
+    font-size: 14px; 
+    text-align: 10px 0 10px;
+    text-align: center;
+}
+.marker{
+    display: inline-block;
+    font-size: 13px;
+    color: blueviolet;
+    border: 1px solid;
+    text-decoration: none;
+    background-color: transparent;
+}
+.marker:hover{
+    background-color: beige ;
+}
+.courses{
+    margin: 0%;
+    padding-top: 10px;
+    text-align: center;
+    width: 100%;
+}
+h2{
+    font-size: 30px;
+    color: blue;
+}
+p{
+    color: rgb(201, 117, 7);
+    font-weight: 200;
+    font-size: 14px;
+    list-style: 600;
+    padding: 10px;
+}
+.row{
+    margin-top: 10px;
+    display: flex;
+    justify-content:space-between;
+}
+.courses-col{
+    flex-basis: 20px;
+    margin: 3%;
+    border-radius: 10px;
+    box-sizing: border-box;
+    background-color: aqua;
+    transition: 0.10s;
+}
+.courses-col:hover{
+    box-shadow: 0 0 20px red;
+}
+.placements{
+    width: 80%;
+    margin: auto;
+    text-align: center;
+    padding-top: 50%;
+}
+.placements-col{
+    flex-basis: 43%;
+    margin-bottom: 10%;
+    border-radius: 15%;
+    position: relative;
+    overflow: hidden;
+}
+.placements-col img{
+    width: 100%;
+}
+

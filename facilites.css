@@ -1,0 +1,14 @@
+.facilites{
+    flex: 1px;
+}
+h1{
+    color: chartreuse;
+    text-align: center;
+    top: 50%;
+    right: 25%;
+}
+.row{
+    height: 100px;
+    width: 100px;
+
+}
